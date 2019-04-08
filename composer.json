@@ -1,0 +1,16 @@
+{
+    "name": "arcbjorn/api-rate-limiter",
+    "description": "Advanced API rate limiting with multiple strategies and Redis backend",
+    "type": "library",
+    "require": {
+        "php": "^7.2",
+        "illuminate/support": "5.8.*",
+        "illuminate/redis": "5.8.*",
+        "predis/predis": "^1.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Arcbjorn\\RateLimiter\\": "src/"
+        }
+    }
+}
